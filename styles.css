@@ -1,0 +1,297 @@
+
+:root {
+  
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+
+body {
+  margin:0;
+  min-height: 100vh;
+  background: rgba(165, 160, 270, 0.99);
+  color:rgb(46, 39, 80);
+  line-height:1.6em;
+}
+
+a {
+  color:white;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration:underline;
+
+}
+
+img {
+  max-width: 100%;
+  display:block;
+}
+button,
+input,
+textarea {
+  font:inherit;
+}
+.yegetsu-rasge,
+.page-footer {
+  padding: 3rem 1.5rem 0;
+}
+
+.yegetsu-rasge{
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(22,39,53);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(209, 213, 219, 0.9);
+}
+
+.nav-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  gap: 1rem;
+}
+
+.site-title {
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform:initial;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items:center;
+}
+
+.nav-links a {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.hero,
+.section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.hero {
+  display:grid;
+  gap: 2rem;
+  align-items:center;
+}
+
+.hero-copy,p {
+  max-width: 540px;
+  color: #000000;
+}
+.hero h1 {
+  font-size: clamp(2.5rem, 3vw, 4rem);
+  margin: 0 0 1rem;
+  line-height: 1.23;
+}
+
+.hero p {
+  margin: 0 0 1.5rem;
+  color: #08090a;
+}
+
+
+.btn {
+  background:#2563eb;
+  color:rgb(252, 249, 249);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content:center;
+  padding: 0.95rem 1.5rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  color: rgb(20, 172, 0);
+}
+
+.hero-visual {
+  display:grid;
+  place-items:center;
+}
+
+.card {
+  background:rgb(23, 90, 9);
+  border: 1px solid green;
+  border-radius:18px;
+  padding: 1.75rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.05);
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content:space-between;
+  gap:1rem;
+  margin-bottom: 1.75rem;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.section-text {
+  color: #6b7280;
+}
+
+.grid-two {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.grid-three {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.overview-list,
+.skill-list,
+.project-list,
+.education-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.overview-list li,
+.skill-item,
+.project-card,
+.education-card,
+.contact-card {
+  background:#ffffff;
+  padding: 1.25rem;
+  border: 1px solid #d1d5db;
+;
+  border-radius: 1.25rem;
+}
+
+.overview-list li strong,
+.skill-item strong {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #111827;
+}
+
+.skill-item {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.project-card h3,
+.education-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.project-card p,
+.education-card p,
+.contact-card p {
+  gap:1rem;
+  margin: 0;
+  color: #6b7280;
+}
+
+
+
+.profile-box {
+  border-radius:18px;
+  overflow:hidden;
+}
+.profile-box img {
+  width: 100%;
+  height: auto;
+  display:grid;
+}
+
+.contact-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  padding: 0.95rem 1rem;
+  background: white;
+  color:#111827;
+}
+
+textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+footer {
+  padding: 1rem 1.5rem 2.5rem;
+  text-align: center;
+  color: #2f00ff;
+}
+
+.help-note {
+  color: #000000;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+@media(min-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 380px;
+  }
+  .grid-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display:inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem #d1d5db;
+    border: 1px solid;
+    border-radius: 12px;
+    background: #f4f4f4;
+    cursor: pointer;
+  }
+  .mobile-menu {
+    display: none;
+    flex-direction:column;
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+  .mobile-menu.show {
+    display:grid;
+  }
+}
